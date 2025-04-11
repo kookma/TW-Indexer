@@ -1,10 +1,11 @@
-created: 20220121085704967
-modified: 20220121135907635
 tags: 
 title: $:/plugins/kookma/indexer/history
 type: text/vnd.tiddlywiki
 
 Full change log  https://kookma.github.io/TW-Indexer/#ChangeLog
 
+* ''1.0.0'' -- 2025.04.10 -- Update to TW 5.3.6 and Gatha 2.0.2
+* ''0.7.0'' -- 2022.12.29 -- Update to TW 5.3.3
+* ''0.6.0'' -- 2022.01.25 -- search improvement
 * ''0.2.0'' -- 2022.01.22 -- public release
 * ''0.1.0'' -- 2022.01.21 -- first beta release

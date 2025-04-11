@@ -1,12 +1,16 @@
 {
     "title": "$:/plugins/kookma/indexer",
+    "version": "1.0.0",
+    "stability": "STABILITY_1_EXPERIMENTAL",
     "name": "Indexer",
     "description": "Create indexes for subject, author, places, objects, etc.",
     "author": "Mohammad Rahmani",
-    "version": "0.7.0",
-    "core-version": ">= 5.2.1",
     "source": "https://github.com/kookma/TW-Indexer",
-    "list": "readme license history",
+    "list": "",
+    "plugin-priority": "",
+    "parent-plugin": "",
+    "dependents": "",
     "plugin-type": "plugin",
-    "dependents": ""
+    "core-version": ">=5.2.1",
+    "packaged-by": "Gatha on 10th April 2025, 23:43:10"
 }

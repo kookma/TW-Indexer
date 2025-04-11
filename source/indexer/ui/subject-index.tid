@@ -1,7 +1,5 @@
 caption: Subject Index
-created: 20220121103605827
 list-after: $:/core/ui/SideBar/More
-modified: 20220125065007746
 tags: $:/tags/SideBar
 title: $:/plugins/kookma/indexer/ui/subject-index
 type: text/vnd.tiddlywiki
