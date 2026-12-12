@@ -4,6 +4,7 @@ type: text/vnd.tiddlywiki
 
 Full change log  https://kookma.github.io/TW-Indexer/#ChangeLog
 
+* ''1.1.0'' -- 2026.12.12 -- Update to TW 5.4.1, minor issues fixed
 * ''1.0.0'' -- 2025.04.10 -- Update to TW 5.3.6 and Gatha 2.0.2
 * ''0.7.0'' -- 2022.12.29 -- Update to TW 5.3.3
 * ''0.6.0'' -- 2022.01.25 -- search improvement

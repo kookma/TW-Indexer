@@ -1,6 +1,6 @@
 {
     "title": "$:/plugins/kookma/indexer",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "stability": "STABILITY_1_EXPERIMENTAL",
     "name": "Indexer",
     "description": "Create indexes for subject, author, places, objects, etc.",
@@ -12,5 +12,5 @@
     "dependents": "",
     "plugin-type": "plugin",
     "core-version": ">=5.2.1",
-    "packaged-by": "Gatha on 10th April 2025, 23:43:10"
+    "packaged-by": "Gatha on 12th December 2026, 19:45:55"
 }
